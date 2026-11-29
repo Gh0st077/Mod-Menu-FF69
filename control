@@ -1,0 +1,9 @@
+Package: com.gh0st77.ghostmenu
+Name: GhostMenu
+Version: 1.0
+Architecture: iphoneos-arm64
+Description: Menu flotante para Free Fire. Sin offsets.
+Maintainer: Gh0st77
+Author: Gh0st77
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000)
